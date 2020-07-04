@@ -53,7 +53,7 @@ value ()는 선택 사항이며 Ordered 인터페이스에 정의 된 순서 값
 참고 : Spring 4.0부터, 어노테이션 기반 순서는 대상 컴포넌트의 순서 값이 고려되는 콜렉션 주입 (대상 클래스 또는 @Bean 메소드)에서 스프링의 많은 컴포넌트에 대해 지원됩니다. 이러한 순서 값은 주입 지점의 우선 순위에 영향을 줄 수 있지만 종속성 관계 및 @DependsOn 선언 (런타임 결정 종속성 그래프에 영향을 미침)에 의해 결정되는 직교 문제인 단일 시작 순서에는 영향을 미치지 않습니다.  
 Spring 4.1부터 표준의 Priority어노테이션을 주문 시나리오에서 이 어노테이션의 drop-in의 대체로 사용할 수 있습니다. 단일 요소를 선택해야하는 경우 @Priority에 추가 시맨틱이있을 수 있습니다 (AnnotationAwareOrderComparator.getPriority (java.lang.Object) 참조).  
 대안으로, 순서 값은 Ordered 인터페이스를 통해 인스턴스별로 결정될 수 있으며, 특정 클래스에 부착 된 하드 코딩 된 값 대신 configuration으로 결정된 인스턴스 값을 허용합니다.  
-비 순차적 오브젝트의 정렬 시맨틱에 대한 세부 사항은 OrderComparator에 대한 javadoc을 참조하십시오. *
+비 순차적 오브젝트의 정렬 시맨틱에 대한 세부 사항은 OrderComparator에 대한 javadoc을 참조하십시오.*
 
 
 -----
